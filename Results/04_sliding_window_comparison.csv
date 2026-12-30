@@ -1,0 +1,3 @@
+experiment,confidence_cutoff,photos,annotated_signs,predicted_boxes,matches,false_boxes,false_boxes_per_photo,box_f1
+Sliding-window baseline,0.99,30,36,757,14,743,24.766666666666666,0.03530895334174023
+Fine-tuning follow-up,0.85,30,36,647,12,635,21.166666666666668,0.035139092240117124
