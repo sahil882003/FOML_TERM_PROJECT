@@ -1,0 +1,7 @@
+classifier,input,evaluation_subset,total,correct,accuracy
+Random Forest + HOG,whole photo,Single-sign validation photos,52,5,0.09615384615384616
+Random Forest + HOG,annotated crop,Single-sign validation photos,52,49,0.9423076923076923
+Plain CNN,whole photo,Single-sign validation photos,52,3,0.057692307692307696
+Plain CNN,annotated crop,Single-sign validation photos,52,50,0.9615384615384616
+Random Forest + HOG,annotated crop,All annotated validation signs,168,159,0.9464285714285714
+Plain CNN,annotated crop,All annotated validation signs,168,163,0.9702380952380952

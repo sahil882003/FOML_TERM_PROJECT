@@ -1,0 +1,7 @@
+classifier,validation_accuracy,validation_macro_f1,test_accuracy,test_macro_f1
+Random Forest,0.9478,0.9378,0.9181,0.8900
+Linear SVM,0.9163,0.8825,0.9103,0.8828
+Logistic Regression,0.9151,0.8878,0.9100,0.8838
+Decision Tree,0.7777,0.7296,0.7382,0.6781
+Compact CNN,0.9658,0.9532,0.9469,0.9216
+Compact CNN + augmentation,0.9665,0.9441,0.9508,0.9286

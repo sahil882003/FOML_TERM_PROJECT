@@ -1,0 +1,6 @@
+baseline_or_input,validation_images,accuracy,macro_f1
+Majority,7830,0.057471,0.002528
+Grayscale pixels,7830,0.666539,0.550628
+Sobel magnitude,7830,0.691826,0.605094
+HOG,7830,0.9151,0.8878
+HOG + colour,7830,0.9102,0.8789
