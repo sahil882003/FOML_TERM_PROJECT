@@ -21,10 +21,9 @@ and Extra Trees on the selected HOG representation. Random forest led
 the classical validation comparison with 94.73% accuracy.
 
 GTSRB_model_comparison.csv
-The seven rows behind Table III, including both CNN variants. Validation
-determined the shortlist. The 12,630-image official test measured
-performance on held-out crops. The plain CNN led test accuracy at 94.73%.
-The augmented CNN had slightly higher test macro-F1 (0.9237 vs 0.9226).
+The 12,630-image official test measured performance on held-out crops. 
+The plain CNN led test accuracy at 94.73%.The augmented CNN had slightly
+higher test macro-F1 (0.9237 vs 0.9226).
 
 phase1_metrics.json
 Detailed saved GTSRB scores. validation_scores includes the majority
@@ -34,18 +33,16 @@ official_test_scores records the test evaluations exported in that run.
 
 additional_classical_metrics.json
 Separate full-data evaluations for linear SVM, decision tree, Extra Trees
-and logistic regression. These supply extra official test rows in Table III.
-The validation_matches_original flag records agreement with the saved
-validation scores. The final notebook evaluates all seven models directly.
+and logistic regression.
 
 2. MOVING FROM SIGN CROPS TO ROAD PHOTOGRAPHS
 
 GTSDB_paired_inputs.csv
-Table IV in machine-readable form. Each frozen classifier received the same
-52 single-sign validation photos and their corresponding annotated crops.
-Each identified 5 signs from full photos and 49 from crops. Both inputs were
-resized to 32 by 32. The comparison measures the combined changes in sign
-size, background and aspect ratio. It does not measure detector performance.
+Each frozen classifier received the same 52 single-sign validation photos and 
+their corresponding annotated crops.Each identified 5 signs from full photos 
+and 49 from crops. Both inputs wereresized to 32 by 32. The comparison measures 
+the combined changes in sign size, background and aspect ratio. 
+It does not measure detector performance.
 
 3. SLIDING-WINDOW DETECTION
 
