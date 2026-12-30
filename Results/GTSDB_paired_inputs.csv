@@ -1,0 +1,5 @@
+classifier,input,correct,total
+Random Forest + HOG,whole photo,5,52
+Random Forest + HOG,annotated crop,49,52
+Plain CNN,whole photo,5,52
+Plain CNN,annotated crop,49,52

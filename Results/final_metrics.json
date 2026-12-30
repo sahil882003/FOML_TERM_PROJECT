@@ -1,0 +1,116 @@
+{
+  "run_mode": "full",
+  "fitting_crops": 31379,
+  "validation_crops": 7830,
+  "feature": "HOG",
+  "classifier": "Plain CNN",
+  "gtsrb_test": {
+    "Random Forest + HOG": {
+      "n": 12630,
+      "accuracy": 0.9173396674584323,
+      "macro_f1_present_classes": 0.889114251523966,
+      "macro_f1_all43": 0.889114251523966
+    },
+    "Compact CNN": {
+      "n": 12630,
+      "accuracy": 0.947347585114806,
+      "macro_f1_present_classes": 0.9226172408587893,
+      "macro_f1_all43": 0.9226172408587893
+    },
+    "Compact CNN + augmentation": {
+      "n": 12630,
+      "accuracy": 0.9423594615993666,
+      "macro_f1_present_classes": 0.9236693586240384,
+      "macro_f1_all43": 0.9236693586240384
+    }
+  },
+  "gtsdb_validation_annotated_crops": {
+    "Random Forest + HOG": {
+      "n": 168,
+      "accuracy": 0.9523809523809523,
+      "macro_f1_present_classes": 0.9574867030749384,
+      "macro_f1_all43": 0.7348153767784411
+    },
+    "Plain CNN": {
+      "n": 168,
+      "accuracy": 0.9821428571428571,
+      "macro_f1_present_classes": 0.9744515865727987,
+      "macro_f1_all43": 0.747834938532613
+    }
+  },
+  "gtsdb_test": {
+    "settings": {
+      "resolution": 1280,
+      "confidence": 0.75
+    },
+    "validation_comparison": {
+      "Random Forest + HOG": {
+        "scenes": 120,
+        "GT_signs": 168,
+        "predictions": 163,
+        "localized_signs": 152,
+        "localization_precision": 0.9325153374233128,
+        "localization_recall": 0.9047619047619048,
+        "localization_f1": 0.9184290030211482,
+        "conditional_crop_accuracy": 0.9342105263157895,
+        "joint_correct_signs": 142,
+        "end_to_end_precision": 0.8711656441717791,
+        "end_to_end_recall": 0.8452380952380952,
+        "end_to_end_f1": 0.8580060422960725
+      },
+      "Plain CNN": {
+        "scenes": 120,
+        "GT_signs": 168,
+        "predictions": 163,
+        "localized_signs": 152,
+        "localization_precision": 0.9325153374233128,
+        "localization_recall": 0.9047619047619048,
+        "localization_f1": 0.9184290030211482,
+        "conditional_crop_accuracy": 0.9868421052631579,
+        "joint_correct_signs": 150,
+        "end_to_end_precision": 0.9202453987730062,
+        "end_to_end_recall": 0.8928571428571429,
+        "end_to_end_f1": 0.906344410876133
+      }
+    },
+    "test_comparison": {
+      "Random Forest + HOG": {
+        "scenes": 300,
+        "GT_signs": 361,
+        "predictions": 335,
+        "localized_signs": 322,
+        "localization_precision": 0.9611940298507463,
+        "localization_recall": 0.8919667590027701,
+        "localization_f1": 0.9252873563218391,
+        "conditional_crop_accuracy": 0.9782608695652174,
+        "joint_correct_signs": 315,
+        "end_to_end_precision": 0.9402985074626866,
+        "end_to_end_recall": 0.8725761772853186,
+        "end_to_end_f1": 0.9051724137931034
+      },
+      "Plain CNN": {
+        "scenes": 300,
+        "GT_signs": 361,
+        "predictions": 335,
+        "localized_signs": 322,
+        "localization_precision": 0.9611940298507463,
+        "localization_recall": 0.8919667590027701,
+        "localization_f1": 0.9252873563218391,
+        "conditional_crop_accuracy": 0.9906832298136646,
+        "joint_correct_signs": 319,
+        "end_to_end_precision": 0.9522388059701492,
+        "end_to_end_recall": 0.8836565096952909,
+        "end_to_end_f1": 0.9166666666666667
+      }
+    },
+    "validation_selected_classifier": "Plain CNN",
+    "pooled_class_correct_AP50": {
+      "Random Forest + HOG": 0.9130489331608648,
+      "Plain CNN": 0.939710699848897
+    },
+    "detector": {
+      "mAP50": 0.9568823808704474,
+      "mAP50_95": 0.7562972374731706
+    }
+  }
+}

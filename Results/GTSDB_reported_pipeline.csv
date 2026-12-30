@@ -1,0 +1,2 @@
+classifier,input_px,confidence_cutoff,iou_threshold,predicted_boxes,annotated_signs,localization_matches,class_correct_matches,end_to_end_f1
+Plain CNN,1280,0.75,0.5,335,361,322,319,0.9166666666666667
